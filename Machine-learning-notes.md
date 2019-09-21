@@ -6,3 +6,9 @@ https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestC
 The CountVectorizer provides a simple way to both tokenize a collection of text documents and build a vocabulary of known words, but also to encode new documents using that vocabulary. ... Call the transform() function on one or more documents as needed to encode each as a vector.CountVectorizer
 The CountVectorizer provides a simple way to both tokenize a collection of text documents and build a vocabulary of known words, but also to encode new documents using that vocabulary. ... Call the transform() function on one or more documents as needed to encode each as a vector. https://machinelearningmastery.com/prepare-text-data-machine-learning-scikit-learn/
 
+## Logistic Regression (aka logit, MaxEnt) classifier. `from sklearn.linear_model import LogisticRegression`
+
+In the multiclass case, the training algorithm uses the one-vs-rest (OvR) scheme if the ‘multi_class’ option is set to ‘ovr’, and uses the cross-entropy loss if the ‘multi_class’ option is set to ‘multinomial’. (Currently the ‘multinomial’ option is supported only by the ‘lbfgs’, ‘sag’, ‘saga’ and ‘newton-cg’ solvers.)
+
+This class implements regularized logistic regression using the ‘liblinear’ library, ‘newton-cg’, ‘sag’, ‘saga’ and ‘lbfgs’ solvers. Note that regularization is applied by default. It can handle both dense and sparse input. Use C-ordered arrays or CSR matrices containing 64-bit floats for optimal performance; any other input format will be converted (and copied)
+https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html
