@@ -31,3 +31,20 @@ https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEn
 https://www.youtube.com/watch?v=EQ7z6LsDe0E
 
 ## MinMaxScaler `from sklearn.preprocessing import MinMaxScaler`
+class sklearn.preprocessing.MinMaxScaler(feature_range=(0, 1), copy=True)[source]
+Transforms features by scaling each feature to a given range.
+
+This estimator scales and translates each feature individually such that it is in the given range on the training set, e.g. between zero and one.
+
+The transformation is given by:
+
+X_std = (X - X.min(axis=0)) / (X.max(axis=0) - X.min(axis=0))
+X_scaled = X_std * (max - min) + min
+where min, max = feature_range.
+
+The transformation is calculated as:
+
+X_scaled = scale * X + min - X.min(axis=0) * scale
+where scale = (max - min) / (X.max(axis=0) - X.min(axis=0))
+This transformation is often used as an alternative to zero mean, unit variance scaling
+https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html
