@@ -20,3 +20,14 @@ https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEnc
 Preprocessing - Label Encoding
 https://www.youtube.com/watch?v=IffHV_AS_Do
 
+## OneHotEncoder  `from sklearn.preprocessing import OneHotEncoder`
+class sklearn.preprocessing.OneHotEncoder(n_values=None, categorical_features=None, categories=None, drop=None, sparse=True, dtype=<class ‘numpy.float64’>, handle_unknown=’error’)[source]
+Encode categorical integer features as a one-hot numeric array.
+
+The input to this transformer should be an array-like of integers or strings, denoting the values taken on by categorical (discrete) features. The features are encoded using a one-hot (aka ‘one-of-K’ or ‘dummy’) encoding scheme. This creates a binary column for each category and returns a sparse matrix or dense array.
+
+By default, the encoder derives the categories based on the unique values in each feature. Alternatively, you can also specify the categories manually. The OneHotEncoder previously assumed that the input features take on values in the range [0, max(values)). This behaviour is deprecated.
+https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEncoder.html
+https://www.youtube.com/watch?v=EQ7z6LsDe0E
+
+## MinMaxScaler `from sklearn.preprocessing import MinMaxScaler`
