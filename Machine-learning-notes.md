@@ -48,3 +48,30 @@ X_scaled = scale * X + min - X.min(axis=0) * scale
 where scale = (max - min) / (X.max(axis=0) - X.min(axis=0))
 This transformation is often used as an alternative to zero mean, unit variance scaling
 https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html
+https://www.youtube.com/watch?v=8I1tAjGsAb8
+
+## cross_val_score  ` from sklearn.model_selection import cross_val_score`
+Evaluate a score by cross-validation
+
+Read more in the User Guide.
+
+Parameters:	
+estimator : estimator object implementing ‘fit’
+The object to use to fit the data.
+
+X : array-like
+The data to fit. Can be for example a list, or an array.
+
+y : array-like, optional, default: None
+The target variable to try to predict in the case of supervised learning.
+
+groups : array-like, with shape (n_samples,), optional
+Group labels for the samples used while splitting the dataset into train/test set. Only used in conjunction with a “Group” cv instance (e.g., GroupKFold).
+
+scoring : string, callable or None, optional, default: None
+A string (see model evaluation documentation) or a scorer callable object / function with signature scorer(estimator, X, y) which should return only a single value.
+
+Similar to cross_validate but only a single metric is permitted.
+
+If None, the estimator’s default scorer (if available) is used
+https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.cross_val_score.html
