@@ -12,3 +12,11 @@ In the multiclass case, the training algorithm uses the one-vs-rest (OvR) scheme
 
 This class implements regularized logistic regression using the ‘liblinear’ library, ‘newton-cg’, ‘sag’, ‘saga’ and ‘lbfgs’ solvers. Note that regularization is applied by default. It can handle both dense and sparse input. Use C-ordered arrays or CSR matrices containing 64-bit floats for optimal performance; any other input format will be converted (and copied)
 https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html
+
+## LabelEncoder   `from sklearn.preprocessing import LabelEncoder`
+LabelEncoder can be used to normalize labels.
+It can also be used to transform non-numerical labels (as long as they are hashable and comparable) to numerical labels.
+https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html
+Preprocessing - Label Encoding
+https://www.youtube.com/watch?v=IffHV_AS_Do
+
